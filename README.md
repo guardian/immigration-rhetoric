@@ -127,7 +127,7 @@ By default, stages 01-03 write beneath `data/pipeline_output/`; use the stage-sp
 
 ## Citation
 
-If you use this code or data, please cite the Zenodo archive (DOI: 10.5281/zenodo.23982091) and the associated paper (TODO: paper DOI). Citation metadata is in `CITATION.cff`.
+If you use this code or data, please cite the Zenodo archive (DOI: 10.5281/zenodo.23982091) and the associated paper (https://doi.org/10.1093/pnasnexus/pgag391). Citation metadata is in `CITATION.cff`.
 
 ## License and attribution
 
