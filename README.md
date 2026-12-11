@@ -4,6 +4,8 @@ GitHub repo: https://github.com/guardian/immigration-rhetoric
 
 Replication code for the analysis of sentiment towards immigration in UK parliamentary speeches. The pipeline downloads Hansard debates, attaches speaker metadata, extracts immigration-related snippets, prepares and consolidates annotations, trains relevance and sentiment classifiers, applies them to the full archive of speeches, and reproduces the paper's figures.
 
+Note: the release tagged [v1.0.0](https://github.com/guardian/immigration-rhetoric/releases/tag/v1.0.0) is the release that replicates the results of the paper. Any changes subsequent to this are to commit security updates -- we cannot guarantee they will replicate the paper exactly.
+
 ## Repository contents
 
 The Python package is in `src/immigration_rhetoric/`. The release workflow follows the package-stage names:
