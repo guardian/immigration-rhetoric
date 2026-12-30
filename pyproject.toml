@@ -48,3 +48,10 @@ pythonpath = ["src"]
 
 [tool.uv.sources]
 en-core-web-lg = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.7.1/en_core_web_lg-3.7.1-py3-none-any.whl" }
+
+# Avoid probing the GitHub release asset during resolution. Keep this metadata in
+# sync with the wheel when upgrading the model.
+[[tool.uv.dependency-metadata]]
+name = "en-core-web-lg"
+version = "3.7.1"
+requires-dist = ["spacy>=3.7.2,<3.8.0"]
